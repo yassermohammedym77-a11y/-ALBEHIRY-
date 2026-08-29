@@ -1,393 +1,670 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>شركة البحيري للعمارة والديكور (ALBEHIRY) | Portfolio</title>
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --text-main: #ffffff;
-            --text-muted: #cbd5e1;
-            --accent: #d4af37;
-            --card-bg: rgba(30, 41, 59, 0.75);
-            --nav-bg: rgba(15, 23, 42, 0.95);
-        }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior & Decor Architecture Portfolio | شركة البحيري للعمارة والديكور (ALBEHIRY)</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-main: #ffffff;
+            --text-muted: #cbd5e1;
+            --accent: #d4af37;
+            --card-bg: rgba(30, 41, 59, 0.75);
+            --nav-bg: rgba(15, 23, 42, 0.95);
+        }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
-        body {
-            color: var(--text-main);
-            line-height: 1.6;
-            min-height: 100vh;
-            background-color: var(--bg-color);
-        }
+        body {
+            color: var(--text-main);
+            line-height: 1.6;
+            min-height: 100vh;
+            background-color: var(--bg-color);
+        }
 
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.5rem 5%;
-            background: var(--nav-bg);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            z-index: 1000;
-        }
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background: var(--nav-bg);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            z-index: 1000;
+        }
 
-        .logo {
-            font-size: 1.1rem;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: var(--accent);
-        }
+        .logo {
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
 
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
-        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
 
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-main);
-            font-size: 0.9rem;
-            letter-spacing: 1px;
-            transition: color 0.3s;
-        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
 
-        .nav-links a:hover {
-            color: var(--accent);
-        }
+        .nav-links a:hover {
+            color: var(--accent);
+        }
 
-        /* Hero Section */
-        .hero {
-            padding: 160px 10% 60px;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-        }
+        /* Hero Section */
+        .hero {
+            padding: 160px 10% 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
 
-        .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 300;
-            line-height: 1.2;
-            margin-bottom: 1.5rem;
-        }
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 300;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
 
-        .hero p.tagline {
-            font-size: 1.2rem;
-            color: var(--text-muted);
-            max-width: 650px;
-            margin-bottom: 1.5rem;
-        }
+        .hero p.tagline {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin-bottom: 1.5rem;
+        }
 
-        .experience-highlights {
-            list-style: none;
-            margin-bottom: 2rem;
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
+        .experience-highlights {
+            list-style: none;
+            margin-bottom: 2rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
 
-        .experience-highlights li {
-            position: relative;
-            padding-right: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
+        .experience-highlights li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
 
-        .experience-highlights li::before {
-            content: "—";
-            position: absolute;
-            right: 0;
-            color: var(--accent);
-        }
+        .experience-highlights li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
 
-        .btn {
-            display: inline-block;
-            padding: 0.8rem 2rem;
-            background-color: var(--accent);
-            color: #0f172a;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            transition: all 0.3s;
-            border: none;
-            cursor: pointer;
-            border-radius: 2px;
-        }
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background-color: var(--accent);
+            color: #0f172a;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            border-radius: 2px;
+        }
 
-        .btn:hover {
-            background-color: #ffffff;
-            color: #0f172a;
-        }
+        .btn:hover {
+            background-color: #ffffff;
+            color: #0f172a;
+        }
 
-        /* Portfolio Grid */
-        .portfolio {
-            padding: 4rem 10% 5rem;
-        }
+        /* Portfolio Grid */
+        .portfolio {
+            padding: 4rem 10% 5rem;
+        }
 
-        .section-title {
-            font-size: 2rem;
-            font-weight: 300;
-            margin-bottom: 0.5rem;
-            text-align: center;
-            letter-spacing: 1px;
-            color: #fff;
-        }
+        .section-title {
+            font-size: 2rem;
+            font-weight: 300;
+            margin-bottom: 0.5rem;
+            text-align: center;
+            letter-spacing: 1px;
+            color: #fff;
+        }
 
-        .section-subtitle {
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            margin-bottom: 3rem;
-        }
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 3rem;
+        }
 
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2.5rem;
-        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
 
-        .project-card {
-            background: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            border-radius: 6px;
-            overflow: hidden;
-            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
-            transition: transform 0.3s, border-color 0.3s;
-            cursor: pointer;
-        }
+        .project-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            transition: transform 0.3s, border-color 0.3s;
+            cursor: pointer;
+        }
 
-        .project-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--accent);
-        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
 
-        .project-link {
-            display: block;
-            position: relative;
-            overflow: hidden;
-            height: 240px;
-            background: #1e293b;
-        }
+        .project-link {
+            display: block;
+            position: relative;
+            overflow: hidden;
+            height: 240px;
+            background: #1e293b;
+        }
 
-        .project-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.4s ease;
-        }
+        .project-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
 
-        .project-card:hover .project-img {
-            transform: scale(1.05);
-        }
+        .project-card:hover .project-img {
+            transform: scale(1.05);
+        }
 
-        .project-link::after {
-            content: "انقر لعرض الصورة والتفاصيل ←";
-            position: absolute;
-            inset: 0;
-            background: rgba(15, 23, 42, 0.85);
-            color: var(--accent);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            padding: 1rem;
-            text-align: center;
-        }
+        .project-link::after {
+            content: "Click to View Expanded Building Image & Description →";
+            position: absolute;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.85);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            padding: 1rem;
+            text-align: center;
+        }
 
-        .project-card:hover .project-link::after {
-            opacity: 1;
-        }
+        .project-card:hover .project-link::after {
+            opacity: 1;
+        }
 
-        .project-info {
-            padding: 1.5rem;
-        }
+        .project-info {
+            padding: 1.5rem;
+        }
 
-        .project-category {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            color: var(--accent);
-            margin-bottom: 0.3rem;
-            font-weight: 600;
-        }
+        .project-category {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent);
+            margin-bottom: 0.3rem;
+            font-weight: 600;
+        }
 
-        .project-title {
-            font-size: 1.2rem;
-            margin-bottom: 0.5rem;
-            color: #fff;
-        }
+        .project-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
 
-        .project-desc {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-        }
+        .project-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
 
-        /* Modal */
-        .modal {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(10, 15, 28, 0.95);
-            z-index: 2000;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-        }
+        /* Lightbox Overlay (Modal) */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 15, 28, 0.95);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
 
-        .modal-content {
-            background: #1e293b;
-            border: 1px solid var(--accent);
-            border-radius: 8px;
-            max-width: 800px;
-            width: 100%;
-            padding: 2rem;
-            position: relative;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.8);
-            text-align: right;
-            max-height: 90vh;
-            overflow-y: auto;
-        }
+        .modal-content {
+            background: #1e293b;
+            border: 1px solid var(--accent);
+            border-radius: 8px;
+            max-width: 800px;
+            width: 100%;
+            padding: 2rem;
+            position: relative;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+            text-align: left;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
 
-        .modal-close {
-            position: absolute;
-            top: 15px;
-            left: 20px;
-            font-size: 2rem;
-            color: #fff;
-            cursor: pointer;
-            line-height: 1;
-            z-index: 10;
-        }
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 2rem;
+            color: #fff;
+            cursor: pointer;
+            line-height: 1;
+            z-index: 10;
+        }
 
-        .modal-close:hover {
-            color: var(--accent);
-        }
+        .modal-close:hover {
+            color: var(--accent);
+        }
 
-        .modal-preview-box {
-            width: 100%;
-            height: 380px;
-            background: #0f172a;
-            border: 1px solid rgba(255,255,255,0.1);
-            border-radius: 6px;
-            overflow: hidden;
-            margin-bottom: 1.5rem;
-        }
+        .modal-preview-box {
+            width: 100%;
+            height: 380px;
+            background: #0f172a;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 6px;
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
 
-        .modal-preview-box img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+        .modal-preview-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
 
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2.3rem; }
-            .nav-links { display: none; }
-            .modal-preview-box { height: 240px; }
-        }
-    </style>
+        .modal-category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: var(--accent);
+            letter-spacing: 1.5px;
+            font-weight: bold;
+        }
+
+        .modal-title {
+            font-size: 1.8rem;
+            color: #fff;
+            margin: 0.4rem 0 1rem;
+        }
+
+        .modal-desc {
+            font-size: 1rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 10%;
+            background: rgba(15, 23, 42, 0.85);
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .contact form {
+            max-width: 500px;
+            margin: 2rem auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact input, .contact textarea {
+            padding: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 4px;
+            font-size: 0.9rem;
+            background: rgba(255, 255, 255, 0.05);
+            color: #fff;
+        }
+
+        .contact input::placeholder, .contact textarea::placeholder {
+            color: #a0aec0;
+        }
+
+        .contact textarea {
+            resize: vertical;
+            height: 120px;
+        }
+
+        .direct-contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            margin-top: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .contact-item a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding: 2rem 5%;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            background: rgba(10, 15, 28, 0.95);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-signatures {
+            text-align: right;
+            font-size: 0.85rem;
+            color: var(--accent);
+            line-height: 1.4;
+        }
+
+        .footer-signatures span {
+            display: block;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.3rem; }
+            .nav-links { display: none; }
+            .direct-contact-info {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .modal-preview-box {
+                height: 240px;
+            }
+            footer {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer-signatures {
+                text-align: center;
+            }
+        }
+    </style>
 </head>
 <body>
 
-    <nav>
-        <div class="logo">شركة البحيري | ALBEHIRY</div>
-        <ul class="nav-links">
-            <li><a href="#projects">المشروعات</a></li>
-            <li><a href="#about">الخبرة</a></li>
-            <li><a href="#contact">التواصل</a></li>
-        </ul>
-    </nav>
+    <nav>
+        <div class="logo">شركة البحيري | ALBEHIRY</div>
+        <ul class="nav-links">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
 
-    <section class="hero" id="about">
-        <h1>شركة البحيري للعمارة والديكور (ALBEHIRY)</h1>
-        <p class="tagline">شركة البحيري للعمارة والديكور (مهندسون ومقاولون) — متخصصون في التصميم الداخلي السكني والتنفيذي للفيلا والقصور.</p>
-        
-        <ul class="experience-highlights">
-            <li>الديكور المعماري والتصميم الداخلي للمقرات المصرفية الكبرى</li>
-            <li>تنفيذ الديكورات والتصاميم الفاخرة للقصور والفيلا الملكية</li>
-            <li>الهندسة الداخلية المتكاملة والمقاولات للقطاع السكني والتجاري</li>
-        </ul>
+    <section class="hero" id="about">
+        <h1>شركة البحيري للعمارة والديكور (ALBEHIRY)</h1>
+        <p class="tagline">شركة البحيري للعمارة والديكور (مهندسون ومقاولون) — Specializing in high-end residential interior engineering, luxury villas, and architectural decor solutions.</p>
+        
+        <ul class="experience-highlights">
+            <li>Architectural decor & interior design for premier banking headquarters</li>
+            <li>Bespoke luxury estate and interior decor for royal residences</li>
+            <li>Turnkey interior engineering and contracting for high-profile private villas</li>
+        </ul>
 
-        <a href="#projects" class="btn">عرض الأعمال المختارة</a>
-    </section>
+        <a href="#projects" class="btn">View Selected Works</a>
+    </section>
 
-    <section class="portfolio" id="projects">
-        <h2 class="section-title">أعمال مختارة</h2>
-        <p class="section-subtitle">اضغط على أي مشروع للتكبير وقراءة الوصف الفني والتنفيذي.</p>
-        
-        <div class="grid">
-            <!-- Project Example 1 -->
-            <div class="project-card" onclick="openModal('Commercial & Banking', 'Corporate Bank Headquarters', 'هندسة داخلية وديكور معماري مصمم خصيصًا لمساحات تنفيذية في قطاع الخدمات المصرفية للشركات.', 'assets/images/bank.jpg')">
-                <div class="project-link">
-                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Corporate Bank HQ" class="project-img">
-                </div>
-                <div class="project-info">
-                    <div class="project-category">Commercial & Banking</div>
-                    <h3 class="project-title">Corporate Bank Headquarters</h3>
-                    <p class="project-desc">هندسة داخلية وديكور معماري مصمم خصيصًا لمساحات تنفيذية في قطاع الخدمات المصرفية للشركات.</p>
-                </div>
-            </div>
+    <section class="portfolio" id="projects">
+        <h2 class="section-title">Featured Works</h2>
+        <p class="section-subtitle">Click on any building image to view the expanded photo and detailed architectural description.</p>
+        
+        <div class="grid">
+            <!-- Project 1 -->
+            <div class="project-card" onclick="openModal('Commercial & Banking', 'Corporate Bank Headquarters', 'Interior engineering and architectural decor designed for executive corporate banking spaces. Features bespoke acoustic wood paneling, executive conference layouts, and integrated architectural lighting.', 'bank.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\filter\1\120.jpg" alt="Corporate Bank HQ" class="project-img" onerror="this.src='d:\البحيري\private folder\\Private\صور أعمال البحيري\صور بروفايل 2\DSC00140.JPG'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Commercial & Banking</div>
+                    <h3 class="project-title">Corporate Bank Headquarters</h3>
+                    <p class="project-desc">هندسة داخلية وديكور معماري مصمم خصيصًا لمساحات تنفيذية في قطاع الخدمات المصرفية للشركات. يتميز بألواح خشبية صوتية مصممة حسب الطلب، وتصميمات قاعات اجتماعات تنفيذية، وإضاءة معمارية متكاملة.</p>
+                </div>
+            </div>
 
-            <!-- Project Example 2 -->
-            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'تصميم هادئ يركز على دمج الملمس الناعم، وألواح رأسية مُصممة خصيصاً، وشرائط إضاءة خلفية دافئة.', 'assets/images/bedroom.jpg')">
-                <div class="project-link">
-                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80" alt="Master Bedroom Sanctuary" class="project-img">
-                </div>
-                <div class="project-info">
-                    <div class="project-category">Private Residential</div>
-                    <h3 class="project-title">Master Bedroom Sanctuary</h3>
-                    <p class="project-desc">تصميم هادئ يركز على دمج الملمس الناعم، وألواح رأسية مُصممة خصيصاً، وشرائط إضاءة خلفية دافئة.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+            <!-- Project 2 -->
+            <div class="project-card" onclick="openModal('Royal & Luxury Estate', 'Royal Residence Interior', 'Custom luxury finishes, intricate spatial design, hand-carved decorative ceilings, and artisanal craftsmanship executed for high-profile royal estates.', 'royal.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\filter\1\146.jpg" alt="Royal Residence Interior" class="project-img" onerror="this.src='d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\filter\1\146.jpg'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Royal & Luxury Estate</div>
+                    <h3 class="project-title">Royal Residence Interior</h3>
+                    <p class="project-desc">تشطيبات فاخرة ومخصصة، وتصميم مكاني متقن، وأسقف مزخرفة منحوتة يدوياً، وحرفية فنية عالية نُفِّذت خصيصاً للقصور الملكية المرموقة.</p>
+                </div>
+            </div>
 
-    <!-- Modal Component -->
-    <div id="projectModal" class="modal" onclick="closeModal(event)">
-        <div class="modal-content" onclick="event.stopPropagation()">
-            <span class="modal-close" onclick="closeModalDirect()">&times;</span>
-            <div class="modal-preview-box">
-                <img id="modalImg" src="" alt="Project Preview">
-            </div>
-            <div id="modalCategory" class="modal-category"></div>
-            <h3 id="modalTitle" class="modal-title"></h3>
-            <p id="modalDesc" class="modal-desc"></p>
-        </div>
-    </div>
+            <!-- Project 3 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Grand Villa Transformation', 'Comprehensive villa decor layout focusing on natural illumination, custom wood paneling, marble flooring, and acoustic space optimization.', 'villa.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\105.jpg" alt="Grand Villa Transformation" class="project-img" onerror="this.src='d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\ملف صور التجهيز\msc\04\thumbnail_Image.jpg'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Residential</div>
+                    <h3 class="project-title">Grand Villa Transformation</h3>
+                    <p class="project-desc">تصميم شامل لديكور الفيلا يركز على الإضاءة الطبيعية، والألواح الخشبية المصممة خصيصاً، والأرضيات الرخامية، وتحسين الخصائص الصوتية للمساحات.</p>
+                </div>
+            </div>
 
-    <script>
-        function openModal(category, title, desc, imgSrc) {
-            document.getElementById('modalCategory').innerText = category;
-            document.getElementById('modalTitle').innerText = title;
-            document.getElementById('modalDesc').innerText = desc;
-            document.getElementById('modalImg').src = imgSrc;
-            document.getElementById('projectModal').style.display = 'flex';
-        }
+            <!-- Project 4 -->
+            <div class="project-card" onclick="openModal('Luxury Apartment', 'Skyline Penthouse Suite', 'Open-concept luxury interior featuring custom ambient lighting, floor-to-ceiling panoramic glass integration, and premium imported stone finishes.', 'penthouse.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\filter\photo\vella5.jpg" alt="Skyline Penthouse Suite" class="project-img" onerror="this.src='d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\filter\photo\vella5.jpg'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Luxury Apartment</div>
+                    <h3 class="project-title">Skyline Penthouse Suite</h3>
+                    <p class="project-desc">تصميم داخلي فاخر ومفتوح المساحة، يتميز بإضاءة محيطية مُصممة خصيصاً، وواجهات زجاجية بانورامية تمتد من الأرضية حتى السقف، وتشطيبات من أحجار مستوردة عالية الجودة.</p>
+                </div>
+            </div>
 
-        function closeModalDirect() {
-            document.getElementById('projectModal').style.display = 'none';
-        }
+            <!-- Project 5 -->
+            <div class="project-card" onclick="openModal('Hospitality', 'Boutique Hotel Lobby', 'Sophisticated hospitality interior design blending warm polished marble, custom brass trim accents, and cozy luxury seating lounges for international guest arrival.', 'd:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\115.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\115.jpg" alt="Boutique Hotel Lobby" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Hospitality</div>
+                    <h3 class="project-title">Boutique Hotel Lobby</h3>
+                    <p class="project-desc">تصميم داخلي راقٍ للضيافة يمزج بين الرخام المصقول الدافئ، ولمسات الزخرفة النحاسية المصممة خصيصًا، وصالات جلوس فاخرة ومريحة لاستقبال الضيوف الدوليين.</p>
+                </div>
+            </div>
 
-        function closeModal(event) {
-            if (event.target.id === 'projectModal') {
-                closeModalDirect();
-            }
-        }
-    </script>
-</body>
-</html>
+            <!-- Project 6 -->
+            <div class="project-card" onclick="openModal('Corporate Workspace', 'Executive Boardroom', 'Ergonomic acoustic paneling combined with minimalist architectural lighting, integrated teleconferencing technology, and solid wood conference table.', 'boardroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\114.jpg" alt="Executive Boardroom" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Corporate Workspace</div>
+                    <h3 class="project-title">Executive Boardroom</h3>
+                    <p class="project-desc">ألواح صوتية مريحة مع إضاءة معمارية بسيطة لتحقيق كفاءة الشركات.</p>
+                </div>
+            </div>
+
+            <!-- Project 7 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Contemporary Living Lounge', 'Harmonious blending of plush custom upholstery, rich dark wood wall paneling, and integrated smart LED backlight channels.', 'lounge.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\111.jpg" alt="Contemporary Living Lounge" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Residential</div>
+                    <h3 class="project-title">Contemporary Living Lounge</h3>
+                    <p class="project-desc">مزيج متناغم يجمع بين التنجيد الفاخر، والألواح الخشبية، والواجهات الزجاجية المدمجة الممتدة من الأرضية حتى السقف.</p>
+                </div>
+            </div>
+
+            <!-- Project 8 -->
+            <div class="project-card" onclick="openModal('Hospitality & Dining', 'Fine Dining Atmosphere', 'Intimate architectural lighting design complemented by dark mahogany timber work, gold-leaf ceiling recessed coves, and custom acoustic ceiling installation.', 'dining.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\filter\photo\rstn 2.jpg" alt="Fine Dining Atmosphere" class="project-img" onerror="this.src='d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\filter\photo\rstn 2.jpg'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Hospitality & Dining</div>
+                    <h3 class="project-title">Fine Dining Atmosphere</h3>
+                    <p class="project-desc">تصميم إضاءة معمارية حميمية يكتمل بالأخشاب الداكنة وزخارف السقف المذهبة.</p>
+                </div>
+            </div>
+
+            <!-- Project 9 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\109.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Residential</div>
+                    <h3 class="project-title">Master Bedroom Sanctuary</h3>
+                    <p class="project-desc">تصميم هادئ يركز على دمج الملمس الناعم، وألواح رأسية مُصممة خصيصاً، وشرائط إضاءة خلفية دافئة.</p>
+                </div>
+            </div>
+
+            <!-- Project 10 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\110.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Sky penthouse</div>
+                    <h3 class="project-title">Skyline penthouse of the roof</h3>
+                    <p class="project-desc">تصميم هادئ يضم ألواحاً خشبية وأجواءً ناعمة ومريحة في كل زاوية، مع خلفيات باللون الأرجواني.</p>
+                </div>
+            </div>
+
+            <!-- Project 11 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\102.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Residential</div>
+                    <h3 class="project-title">Luxury resistance room</h3>
+                    <p class="project-desc">تصميم هادئ يجمع بين الأرائك والألواح الخشبية الملساء وشجرة تضفي لمسة من الحياة.</p>
+                </div>
+            </div>
+
+            <!-- Project 12 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التصميم\بروفايل اعمال التصميم\صور علي ورقة العرض\108.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Residential</div>
+                    <h3 class="project-title">Luxury residences</h3>
+                    <p class="project-desc">غرفة معيشة فاخرة تتميز بأريكة مريحة وجدران خشبية تضفي على المكان طابعاً مميزاً وأجواءً دافئة.</p>
+                </div>
+            </div>
+
+            <!-- Project 13 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\photo presintion\03.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Master Villas</div>
+                    <h3 class="project-title">Luxury Villas</h3>
+                    <p class="project-desc">فلل سكنية فاخرة تتميز بمساحات واسعة وإضاءة مذهلة، وتقع على طرق معبدة..</p>
+                </div>
+            </div>
+
+            <!-- Project 14 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\photo presintion\41.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Bank</div>
+                    <h3 class="project-title">Bank Offices</h3>
+                    <p class="project-desc">عند دخولك إلى استوديو التصميم المفتوح والمضاء بنور الشمس، ستجد محطات عمل مريحة تتخللها جدران خضراء نابضة بالحياة وأكشاك هاتف هادئة عازلة للصوت. يوازن المكان بسلاسة بين مناطق العمل الجماعي ومطبخ اجتماعي حيوي، مع لمسة جمالية عصرية راقية..</p>
+                </div>
+            </div>
+
+            <!-- Project 15 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\photo presintion\14.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Barber SHOP</div>
+                    <h3 class="project-title">Barber SHOP</h3>
+                    <p class="project-desc">بمجرد دخولك إلى صالون الحلاقة العتيق، ستكتشف تصميمًا داخليًا كلاسيكيًا يتميز بأعمال خشبية من خشب الماهوجني الفاخر، وكراسي جلدية سوداء قابلة للطي، وتجهيزات نحاسية مصقولة. صف من مرايا الصالون العتيقة، محاطة بأعمدة حلاقة مضيئة، يضفي جوًا راقيًا وخالدًا على كل زيارة.</p>
+                </div>
+            </div>
+
+            <!-- Project 16 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\photo presintion\04.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Residential</div>
+                    <h3 class="project-title">Bookshelf</h3>
+                    <p class="project-desc">عند دخول متجر التجزئة العصري، تتكشف أمامك منصات عرض خرسانية بتصميم بسيط، وأرفف من خشب البلوط الدافئ، وإضاءة خافتة ومدمجة تُبرز تشكيلات مختارة بعناية من المنتجات. وتكتمل أجواء التسوق الأنيقة والمُصممة لخدمة العملاء بوجود منصة استقبال مركزية جذابة وغرف قياس واسعة.</p>
+                </div>
+            </div>
+
+            <!-- Project 17 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\photo presintion\29.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Residential</div>
+                    <h3 class="project-title">Living room</h3>
+                    <p class="project-desc">عند دخول غرفة المعيشة العصرية، تتكشف مساحة جذابة تتوسطها أريكة ركنية وثيرّة بألوان محايدة وطاولة قهوة مصنوعة من خشب مُعاد تدويره. وتغمر النوافذ الكبيرة الغرفة بضوء النهار الطبيعي، مما يبرز دفء الأرضيات الخشبية، وقطعاً فنية بسيطة التصميم، وزاوية مريحة للقراءة.</p>
+                </div>
+            </div>
+
+            <!-- Project 18 -->
+            <div class="project-card" onclick="openModal('Private Residential', 'Master Bedroom Sanctuary', 'Serene layout prioritizing soft fabric texture integration, custom velvet headboards, built-in side tables, and dimmable warm cove lighting.', 'bedroom.jpg')">
+                <div class="project-link">
+                    <img src="d:\البحيري\private folder\\Private\بروفايل 2023\اعمال التنفيذ\filter\1\126.jpg" alt="Master Bedroom Sanctuary" class="project-img" onerror="this.src='https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Private Bank</div>
+                    <h3 class="project-title">Bank international</h3>
+                    <p class="project-desc">عند دخول فرع البنك العصري، تستقبلك ردهة مشرقة ومُرحِّبة تتميز بأرضيات رخامية أنيقة، ولمسات دافئة من الخشب، ومنصات رقمية بتصاميم بسيطة وعصرية. ويستقبل المستشارون الماليون الودودون العملاء عبر مكاتب استشارية مفتوحة، بينما تضمن المكاتب الزجاجية الخاصة -الموزعة على المحيط الخارجي- الخصوصية التامة لمناقشات إدارة الثروات المعقدة..</p>
+                </div>
+            </div>
